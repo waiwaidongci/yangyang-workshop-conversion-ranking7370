@@ -1,0 +1,39 @@
+{
+  "records": [
+    {
+      "type": "impression",
+      "data": {
+        "visitor": "trainee-0",
+        "topic": "paper",
+        "district": "canal",
+        "beginner": true,
+        "as_of": "2026-10-01T00:00:00Z",
+        "impression": "touch-0",
+        "workshop": "book-mending",
+        "channel": "mobile"
+      }
+    },
+    {
+      "type": "registration",
+      "data": {
+        "booking": "booking-0",
+        "visitor": "trainee-0",
+        "workshop": "book-mending",
+        "completed_at": "2026-10-01T02:00:00Z"
+      }
+    },
+    {
+      "type": "impression",
+      "data": {
+        "visitor": "trainee-1",
+        "topic": "music",
+        "district": "canal",
+        "beginner": true,
+        "as_of": "2026-10-04T00:00:00Z",
+        "impression": "touch-1",
+        "workshop": "book-mending",
+        "channel": "mobile"
+      }
+    }
+  ]
+}

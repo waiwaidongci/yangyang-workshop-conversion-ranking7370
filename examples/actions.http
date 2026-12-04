@@ -1,0 +1,25 @@
+@base = http://127.0.0.1:19409
+
+GET {{base}}/health
+
+###
+
+GET {{base}}/v1/actions
+
+###
+
+POST {{base}}/v1/actions/publish-workshop
+Content-Type: application/json
+
+{
+  "workshop": "book-mending",
+  "title": "旧书修补",
+  "district": "canal",
+  "topic": "paper",
+  "beginner": true,
+  "accessible": true,
+  "duration": 45,
+  "capacity": 60,
+  "revision": 1,
+  "deadline": "2026-12-20T00:00:00Z"
+}
