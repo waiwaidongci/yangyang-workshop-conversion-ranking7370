@@ -1,10 +1,10 @@
 """Public actions for the conversion service."""
 
-from . import impressions, ranking, registrations, training, workshops
+from . import impressions, paging, ranking, registrations, training, workshops
 
 
 def configure(db):
-    for unit in (workshops, impressions, registrations, training, ranking):
+    for unit in (workshops, impressions, paging, registrations, training, ranking):
         unit.configure(db)
 
 
@@ -53,5 +53,14 @@ ACTIONS = {
     "model-status": ranking.status,
     "rank-workshops": ranking.rank,
     "rank-and-log": ranking.impressions_for_page,
+    "issue-cards": paging.issue,
+    "open-card-batch": paging.issue,
+    "receive-cards": paging.confirm,
+    "card-receipt": paging.confirm,
+    "acknowledge-cards": paging.confirm,
+    "resume-cards": paging.resume,
+    "next-card-batch": paging.resume,
+    "card-batch": paging.read,
+    "read-card-batch": paging.read,
     "import-history": import_history,
 }
